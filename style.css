@@ -1,0 +1,15 @@
+:root { --bg: #0f2a33; --panel: #173a44; --ink: #fbefd9; --muted: #d6bf98; --accent: #ff9f5a; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 Georgia, "Iowan Old Style", serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 20px 80px; }
+h1 { font-size: 34px; line-height: 1.15; margin: 8px 0 12px; }
+h2 { font-size: 22px; margin: 36px 0 8px; color: var(--accent); }
+h3 { font-size: 18px; margin: 20px 0 4px; }
+p, li { color: var(--ink); }
+ul { padding-left: 22px; }
+a { color: var(--accent); }
+.kicker { font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; margin: 0; }
+.kicker a { text-decoration: none; }
+.muted, .lede { color: var(--muted); }
+.icon { border-radius: 26px; display: block; margin-bottom: 12px; }
+.links { margin-top: 40px; }
